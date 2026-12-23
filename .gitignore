@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-single
+*.log
+*.jks
+*.keystore
+local.properties
